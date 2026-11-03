@@ -362,6 +362,7 @@
     .d-dialog::backdrop { background: rgba(14,28,56,.72); }
     .dn-cab { display: flex; align-items: center; gap: 14px; margin-bottom: 16px; padding-right: 44px; position: relative; min-height: 64px; }
     .dn-cab img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; flex: none; border: 2px solid var(--blanco); box-shadow: 0 0 0 1px var(--salvia); }
+    .dn-ini { width: 64px; height: 64px; border-radius: 50%; flex: none; display: flex; align-items: center; justify-content: center; background: var(--crema-fhs); border: 1.5px dashed var(--salvia); color: var(--salvia-osc); font-family: var(--f-serif); font-weight: 700; font-size: 1.4rem; letter-spacing: .04em; }
     .dn-cab h4 { font-family: var(--f-serif); font-weight: 700; color: var(--marino); font-size: var(--h-card); line-height: 1.15; margin: 0; }
     .dn-cerrar { position: absolute; right: 0; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; border-radius: 50%; border: 1.5px solid var(--salvia-osc); background: transparent; color: var(--salvia-osc); cursor: pointer; display: flex; align-items: center; justify-content: center; padding: 0; }
     .dn-cerrar:hover { background: var(--salvia-osc); color: var(--crema); }
@@ -410,18 +411,6 @@
     .contacto-mail a { text-decoration-thickness: 2px; text-decoration-color: var(--azafran); }
     .contacto-acciones { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px; }
     .contacto-acciones .btn { min-height: 48px; padding: 10px 24px; font-size: 1.05rem; }
-    .contacto-o { display: flex; align-items: center; gap: 14px; margin: 30px 0 20px; color: var(--topo-osc); font-size: .92rem; font-weight: 500; }
-    .contacto-o::before, .contacto-o::after { content: ""; flex: 1; height: 1px; background: var(--line); }
-    .form { display: grid; gap: 16px; }
-    .form label { display: block; font-weight: 600; font-size: .95rem; color: var(--marino); margin-bottom: 6px; }
-    .form input, .form textarea { width: 100%; font: inherit; font-size: 16px; color: var(--tinta); background: var(--blanco); border: 1.5px solid var(--topo); border-radius: 12px; padding: 12px 14px; min-height: 50px; -webkit-appearance: none; appearance: none; }
-    .form textarea { min-height: 130px; resize: vertical; line-height: 1.5; }
-    .form input:focus, .form textarea:focus { outline: 3px solid var(--marino); outline-offset: 1px; border-color: var(--marino); }
-    .form .btn { width: 100%; }
-    .form .btn[disabled] { opacity: .65; cursor: progress; }
-    .form-estado { margin: 0; min-height: 1.4em; font-weight: 500; text-align: center; }
-    .form-estado.ok { color: var(--salvia-osc); }
-    .form-estado.error { color: var(--azafran-texto); }
     .cta-mail { margin: 18px 0 0; font-size: 1rem; }
     .cta-mail a { font-weight: 600; color: var(--marino); }
     .pie { margin-top: clamp(56px, 9vw, 88px); padding-top: 32px; border-top: 1px solid rgba(244,236,228,.25); }
@@ -840,9 +829,13 @@
             </article>
 
             <article class="d-card" aria-labelledby="d-luz">
-              <div class="d-av sin-foto" role="img" aria-label="Espacio para la foto de Luz Genova"><span aria-hidden="true">LG</span></div>
-              <h4 id="d-luz">Luz Genova</h4>
-              <p class="d-pend"><span class="pend">Información [a confirmar]</span></p>
+              <img class="d-av" src="assets/img/docente-luz-genova.jpg" width="480" height="480" loading="lazy" alt="Retrato de Luz Génova, sonriendo, con el pelo largo y oscuro">
+              <h4 id="d-luz">Luz Génova</h4>
+              <ul class="d-roles">
+                <li>Técnica Universitaria en Yoga por la Universidad del Salvador (USAL).</li>
+                <li>Directora de Yogaconnexion.</li>
+              </ul>
+              <button type="button" class="d-leer" data-dialogo="dLuz" aria-haspopup="dialog">Leer más</button>
             </article>
 
           </div>
@@ -894,6 +887,23 @@
               <li>Formada como instructora de <span class="skt">Haṭha Yoga</span> y de meditación.</li>
               <li>Representante de la Escuela Ātmabodha en Bariloche.</li>
               <li>Entre sus maestros se mencionan la Lic. Maite Fernandez de Bobadilla, el Dr. Manmath Gharote, la Lic. Natalia Solvey y la Escuela Vassanti Veda Yoga.</li>
+            </ul>
+          </dialog>
+
+          <!-- Información completa de Luz Génova -->
+          <dialog class="d-dialog" id="dLuz" aria-labelledby="dl-t">
+            <div class="dn-cab">
+              <img src="assets/img/docente-luz-genova.jpg" width="480" height="480" loading="lazy" alt="">
+              <h4 id="dl-t">Luz Génova</h4>
+              <button type="button" class="dn-cerrar" aria-label="Cerrar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+            </div>
+            <ul class="d-roles">
+              <li>Técnica Universitaria en Yoga por la Universidad del Salvador (USAL).</li>
+              <li>Directora de Yogaconnexion.</li>
+              <li>Dedicada a la práctica, el estudio y la docencia en <span class="skt">Haṭha Yoga</span> desde 2017.</li>
+              <li>Formación en Yoga Tradicional.</li>
+              <li>Facilitadora de Biodanza (BAI 26189).</li>
+              <li>Entre sus maestros se mencionan el Dr. Manmath Gharote y la Lic. Natalia Solvey.</li>
             </ul>
           </dialog>
         </div>
@@ -1073,22 +1083,12 @@
 
         <!-- Contacto: email visible + formulario (Netlify Forms) -->
         <div class="contacto reveal" id="contacto">
-          <h3>¿Preferís escribirnos?</h3>
+          <h3>¿Preferís escribirnos por email?</h3>
           <p class="contacto-mail"><a href="mailto:yoga.lonavla@gmail.com?subject=Consulta%20%C2%B7%20Formaci%C3%B3n%20en%20Yoga%20Tradicional%20Nivel%20I%202027">yoga.lonavla@gmail.com</a></p>
           <div class="contacto-acciones">
             <a class="btn btn-primary" href="mailto:yoga.lonavla@gmail.com?subject=Consulta%20%C2%B7%20Formaci%C3%B3n%20en%20Yoga%20Tradicional%20Nivel%20I%202027"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-mail"/></svg>Escribir un email</a>
             <button class="copy" type="button" data-copy="yoga.lonavla@gmail.com" aria-label="Copiar el email">Copiar</button>
           </div>
-          <p class="contacto-o">o dejanos tu consulta acá</p>
-          <form class="form" id="formConsulta" name="consulta" method="POST" action="/gracias.html" data-netlify="true" netlify-honeypot="bot-field">
-            <input type="hidden" name="form-name" value="consulta">
-            <p hidden><label>No completar este campo: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
-            <div><label for="f-nombre">Tu nombre</label><input id="f-nombre" name="nombre" type="text" autocomplete="name" required></div>
-            <div><label for="f-email">Tu email</label><input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required></div>
-            <div><label for="f-mensaje">Tu consulta</label><textarea id="f-mensaje" name="mensaje" rows="4" required></textarea></div>
-            <button class="btn btn-primary" type="submit">Enviar consulta</button>
-            <p class="form-estado" id="formEstado" role="status" aria-live="polite"></p>
-          </form>
           <p class="sr-only" role="status" aria-live="polite" id="copyStatus"></p>
         </div>
 
@@ -1148,33 +1148,6 @@
         setTimeout(() => { btn.textContent = original; btn.classList.remove('ok'); status.textContent = ''; }, 2000);
       });
     });
-
-    /* ====== Formulario de consulta (Netlify Forms): se envía sin salir de la página ====== */
-    (function () {
-      const form = document.getElementById('formConsulta');
-      if (!form) return;
-      const estado = document.getElementById('formEstado');
-      const boton = form.querySelector('button[type="submit"]');
-      form.addEventListener('submit', async e => {
-        e.preventDefault();
-        if (!form.reportValidity()) return;
-        const textoBoton = boton.textContent;
-        boton.disabled = true; boton.textContent = 'Enviando…';
-        estado.className = 'form-estado'; estado.textContent = '';
-        try {
-          const cuerpo = new URLSearchParams(new FormData(form)).toString();
-          const r = await fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: cuerpo });
-          if (!r.ok) throw new Error('HTTP ' + r.status);
-          form.reset();
-          estado.classList.add('ok');
-          estado.textContent = '¡Gracias! Recibimos tu consulta.';
-        } catch (err) {
-          estado.classList.add('error');
-          estado.textContent = 'No pudimos enviar tu consulta. Escribinos a yoga.lonavla@gmail.com o por WhatsApp.';
-        }
-        boton.disabled = false; boton.textContent = textoBoton;
-      });
-    })();
 
     /* ====== Plantel docente: hilera con flechas + biografía de Natalia en un recuadro ====== */
     (function () {

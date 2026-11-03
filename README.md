@@ -82,7 +82,7 @@ Instituciones (bloque 5): cada tarjeta muestra las primeras líneas de su descri
 
 Todo lo que necesitás saber (bloque 6): en escritorio es una grilla de dos columnas con las piezas `i-cursada`, `i-inv`, `i-promos`, `i-cert` e `i-medios`, ubicadas para que las dos columnas terminen en la misma línea. Si se agrega o quita contenido en alguna de esas tarjetas, conviene volver a revisar que sigan parejas.
 
-Plantel docente (dentro del bloque 5, antes de la cinta de fotos): una hilera chica y de bajo perfil. Son tarjetas compactas (foto redonda, nombre y dos o tres líneas) que se corren hacia el costado con las flechas de arriba a la derecha o deslizando con el dedo; no avanza sola. Si todas entran en pantalla, las flechas se ocultan. La información completa de Natalia Solvey, Graciela Bonboni y Florencia Taylor se abre con "Leer más" en un recuadro (un `<dialog>` nativo) que se cierra con la X, con la tecla Esc o tocando afuera. Para sumar un recuadro a otra persona: copiar un `<dialog class="d-dialog">` con un `id` nuevo y poner ese `id` en el `data-dialogo` del botón `d-leer` de su tarjeta. Fotos en `assets/img/`: `docente-andrea-glomba.jpg` y `docente-natalia-solvey.jpg`. Si una docente todavía no tiene foto, su tarjeta puede mostrar un círculo con las iniciales (`<div class="d-av sin-foto">`). Para poner la foto, subir el archivo a `assets/img/` y reemplazar el `<div class="d-av sin-foto">` por `<img class="d-av" src="assets/img/NOMBRE.jpg" width="..." height="..." loading="lazy" alt="Retrato de ...">`. Para sumar a otra persona, copiar una tarjeta `<article class="d-card">`.
+Plantel docente (dentro del bloque 5, antes de la cinta de fotos): una hilera chica y de bajo perfil. Son tarjetas compactas (foto redonda, nombre y dos o tres líneas) que se corren hacia el costado con las flechas de arriba a la derecha o deslizando con el dedo; no avanza sola. Si todas entran en pantalla, las flechas se ocultan. La información completa de Natalia Solvey, Graciela Bonboni y Florencia Taylor se abre con "Leer más" en un recuadro (un `<dialog>` nativo) que se cierra con la X, con la tecla Esc o tocando afuera. Para sumar un recuadro a otra persona: copiar un `<dialog class="d-dialog">` con un `id` nuevo y poner ese `id` en el `data-dialogo` del botón `d-leer` de su tarjeta. Fotos en `assets/img/`: `docente-andrea-glomba.jpg` y `docente-natalia-solvey.jpg`. Si una docente todavía no tiene foto, su tarjeta puede mostrar un círculo con las iniciales (`<div class="d-av sin-foto">` en la tarjeta y `<div class="dn-ini">` en su recuadro). Para poner la foto, subir el archivo a `assets/img/` y reemplazar el `<div class="d-av sin-foto">` por `<img class="d-av" src="assets/img/NOMBRE.jpg" width="..." height="..." loading="lazy" alt="Retrato de ...">`. Para sumar a otra persona, copiar una tarjeta `<article class="d-card">`.
 
 En las fotos `diploma-escuela-hatha-yoga-misiones.jpg` y `egresadas-diplomas-escuela-hatha-yoga-misiones.jpg` están tapados con un mosaico los nombres y DNI de los diplomas. Si se agregan fotos con documentos o datos personales legibles, conviene taparlos antes de publicarlas.
 
@@ -98,25 +98,11 @@ Constante para editar, arriba del `<script>` al final de `index.html`:
 
 Para probarla en local hace falta un servidor (por ejemplo `npx serve` en esta carpeta), porque abrir el archivo directo no carga bien las fuentes.
 
-### Contacto por email y formulario
+### Contacto
 
-El email de contacto es yoga.lonavla@gmail.com. Aparece en el cierre (dentro de la tarjeta de contacto, con botones para escribir y para copiarlo), junto al botón de inscripción del bloque 6 y en el pie. Todos son links `mailto:` normales, sin `target`.
-
-La tarjeta de contacto también tiene un formulario (nombre, email y consulta) que usa **Netlify Forms**: no hace falta servidor propio. Cada consulta se guarda en Netlify (solapa **Forms** del sitio), pero para que además llegue un aviso por email hay que activarlo una sola vez:
-
-1. Entrar a app.netlify.com y abrir el sitio.
-2. Ir a **Forms** y abrir **Submission notifications** (link directo: https://app.netlify.com/projects/hathayogaformacion/forms?tab=notifications).
-3. Tocar **Add notification** y elegir **Email notification**.
-4. En el email de destino poner yoga.lonavla@gmail.com y elegir el formulario `consulta` (o todos).
-5. Guardar.
-
-Los nombres exactos de los botones pueden variar un poco, porque Netlify los cambia de vez en cuando. Los avisos salen de formresponses@netlify.com (revisar la carpeta de spam la primera vez). Como el formulario tiene un campo `email`, al tocar Responder en ese aviso la respuesta va directo a la persona que escribió.
-
-El formulario se envía sin salir de la página y muestra un mensaje de gracias o de error. Si el navegador no tuviera JavaScript, Netlify lleva a `gracias.html`. Tiene un campo trampa (`bot-field`) contra el spam.
+El email de contacto es yoga.lonavla@gmail.com. Aparece en el cierre (dentro de la tarjeta de contacto, con botones para escribir y para copiarlo), junto al botón de inscripción del bloque 6 y en el pie. Todos son links `mailto:` normales, sin `target`. No hay formulario: las consultas llegan directo por WhatsApp o por email.
 
 ### Pendientes
 
-- Plantel docente: foto e información de Luz Genova (su tarjeta muestra un círculo con iniciales y "[a confirmar]"; visible en la página hasta que se cargue).
 - En la página no queda ningún dato marcado como `[a confirmar]`.
-- Fuera de la página: activar en Netlify la notificación por email del formulario `consulta` (ver arriba).
 - Los datos para pagar (alias, CBU, cuenta en dólares) no están en la página: se envían a quien se inscribe.

@@ -107,7 +107,7 @@ Los módulos se numeran 1, 2, 3… 8 (sin ceros a la izquierda).
 - **Marcela Peper:** Doctorado en Ciencias Biológicas en la Facultad de Ciencias Exactas y Naturales de la UBA. Profesora adjunta de la cátedra Hatha Yoga 1 en la Tecnicatura en Yoga y Salud Integral de la Universidad del Gran Rosario (2026).
 - **Graciela Bonboni:** Maestra en Artes Visuales. Técnica Universitaria en Yoga por la Universidad del Salvador. *Leer más* (se abre en un recuadro): Formación, Perfeccionamiento y Especialización Terapéutica y Pedagógica en Yoga Tradicional en la Escuela Ātmabodha; dedicada a la práctica, el estudio y la docencia en Haṭha Yoga a nivel internacional; entre sus maestros se mencionan el Dr. Manmath Gharote, el Prof. Carlos Laporte, el Prof. Esteban Piltch, la Lic. Natalia Solvey y la Prof. Leda Pilello.
 - **Florencia Taylor:** Licenciada en Ciencias Políticas (Diploma de Honor), Universidad de Buenos Aires (UBA). Representante de la Escuela Ātmabodha en Bariloche. *Leer más* (se abre en un recuadro): dedicada a la práctica, el estudio y la docencia en Haṭha Yoga desde 2010; formada como instructora de Haṭha Yoga y de meditación; entre sus maestros se mencionan la Lic. Maite Fernandez de Bobadilla, el Dr. Manmath Gharote, la Lic. Natalia Solvey y la Escuela Vassanti Veda Yoga.
-- **Luz Genova:** ⚠️ PENDIENTE: información y foto (la tarjeta queda con un círculo de iniciales y "[a confirmar]").
+- **Luz Génova:** Técnica Universitaria en Yoga por la Universidad del Salvador (USAL). Directora de Yogaconnexion. *Leer más* (se abre en un recuadro): dedicada a la práctica, el estudio y la docencia en Haṭha Yoga desde 2017; formación en Yoga Tradicional; facilitadora de Biodanza (BAI 26189); entre sus maestros se mencionan el Dr. Manmath Gharote y la Lic. Natalia Solvey.
 
 **Cinta de fotos** (banda de ancho completo con fondo azul marino al final del bloque; 24 fotos, incluidas las de las cursadas y los viajes a la India): una tira de fotos muy grandes que avanza sola hacia un costado, sin textos ni descripciones. También se maneja a mano: con flechas a los lados (anterior y siguiente) o deslizando con el dedo. Al tocarla se frena unos segundos y después retoma sola.
 
@@ -171,7 +171,7 @@ Un solo bloque de datos, ordenado en tarjetas o en columnas.
 > FORMARSE PARA ENSEÑAR. PRACTICAR PARA COMPRENDER.
 
 - **Botón grande:** Inscribirme por WhatsApp
-- **Contacto por email:** tarjeta debajo del botón con el email yoga.lonavla@gmail.com bien visible, botón "Escribir un email", botón "Copiar" y un formulario corto (nombre, email y consulta) que se envía sin salir de la página. El email también aparece junto al botón de inscripción del bloque 6 y en el pie.
+- **Contacto por email:** tarjeta debajo del botón de WhatsApp con el email yoga.lonavla@gmail.com bien visible, botón "Escribir un email" y botón "Copiar". No hay formulario: las consultas van directo por WhatsApp o por email. El email también aparece junto al botón de inscripción del bloque 6 y en el pie.
 - **Pie:** los 3 logos chicos, cada uno con el link a su web, y una fila de links con todas las webs y redes:
   - https://www.lonavlayoga.org/
   - https://yogatmabodha.com/
