@@ -294,6 +294,7 @@
     tbody th { font-weight: 400; width: 58%; padding-right: 12px; }
     tbody tr + tr th, tbody tr + tr td { border-top: 1px solid rgba(154,139,120,.3); }
     td.valor { text-align: right; font-weight: 600; color: var(--marino); font-size: 1.12rem; }
+    .inv-ipc { margin: 14px 0 0; font-size: .92rem; line-height: 1.5; color: var(--tinta); }
     td.valor small { display: block; font-weight: 400; font-size: .88rem; color: var(--tinta); }
 
     .promos { display: grid; gap: 12px; }
@@ -838,6 +839,16 @@
               <button type="button" class="d-leer" data-dialogo="dLuz" aria-haspopup="dialog">Leer más</button>
             </article>
 
+            <article class="d-card" aria-labelledby="d-lola">
+              <img class="d-av" src="assets/img/docente-lola-quezada.jpg" width="300" height="300" loading="lazy" alt="Retrato de Lola Quezada, sonriendo, con una esterilla de yoga y una botella entre las manos">
+              <h4 id="d-lola">Lola Quezada</h4>
+              <ul class="d-roles">
+                <li>Técnica Universitaria en Yoga por la Universidad del Salvador (USAL).</li>
+                <li>Health Coach y Master Sanergista.</li>
+              </ul>
+              <button type="button" class="d-leer" data-dialogo="dLola" aria-haspopup="dialog">Leer más</button>
+            </article>
+
           </div>
 
           <!-- Biografía completa de Natalia Solvey -->
@@ -870,7 +881,7 @@
               <li>Técnica Universitaria en Yoga por la Universidad del Salvador.</li>
               <li>Formación, Perfeccionamiento y Especialización Terapéutica y Pedagógica en Yoga Tradicional en la Escuela Ātmabodha.</li>
               <li>Dedicada a la práctica, el estudio y la docencia en <span class="skt">Haṭha Yoga</span> a nivel internacional.</li>
-              <li>Entre sus maestros se mencionan el Dr. Manmath Gharote, el Prof. Carlos Laporte, el Prof. Esteban Piltch, la Lic. Natalia Solvey y la Prof. Leda Pilello.</li>
+              <li>Entre sus maestros se mencionan el Dr. Manmath Gharote, el Prof. Carlos González Laporte, el Prof. Esteban Piltch, la Lic. Natalia Solvey y la Prof. Leda Pilello.</li>
             </ul>
           </dialog>
 
@@ -906,6 +917,22 @@
               <li>Entre sus maestros se mencionan el Dr. Manmath Gharote y la Lic. Natalia Solvey.</li>
             </ul>
           </dialog>
+
+          <!-- Información completa de Lola Quezada -->
+          <dialog class="d-dialog" id="dLola" aria-labelledby="dlo-t">
+            <div class="dn-cab">
+              <img src="assets/img/docente-lola-quezada.jpg" width="300" height="300" loading="lazy" alt="">
+              <h4 id="dlo-t">Lola Quezada</h4>
+              <button type="button" class="dn-cerrar" aria-label="Cerrar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+            </div>
+            <ul class="d-roles">
+              <li>Técnica Universitaria en Yoga por la Universidad del Salvador (USAL).</li>
+              <li>Formación en Yoga Tradicional (Ātmabodha).</li>
+              <li>Dedicada a la práctica, el estudio y la docencia en <span class="skt">Haṭha Yoga</span> desde 2010.</li>
+              <li>Health Coach y Master Sanergista.</li>
+              <li>Entre sus maestros se mencionan el Dr. Manmath Gharote, el Prof. Carlos González Laporte, la Lic. Natalia Solvey y el Lic. Esteban Piltch.</li>
+            </ul>
+          </dialog>
         </div>
       </div>
 
@@ -913,7 +940,6 @@
       <div class="cinta-wrap">
         <div class="cinta" id="cinta" role="group" aria-label="Fotos de la formación">
           <div class="cinta-pista">
-          <img src="assets/img/thumbs/practica-yoga-rio-selva.jpg" width="960" height="960" loading="lazy" alt="Grupo practicando yoga sobre mats en una terraza de madera, rodeada de selva y con un río de fondo">
           <img src="assets/img/thumbs/gharote-pizarra-alma-cuerpo.jpg" width="1100" height="734" loading="lazy" alt="El Dr. Manmath Gharote dibuja en una pizarra un esquema de cuerpo y alma">
           <img src="assets/img/thumbs/viaje-india-stupa.jpg" width="1100" height="825" loading="lazy" alt="Grupo de viajeros posando en un parque frente a un gran stupa de ladrillo, durante el viaje a la India">
           <img src="assets/img/thumbs/gharote-parampara-linaje-bn.jpg" width="1100" height="676" loading="lazy" alt="El Dr. Manmath Gharote, en blanco y negro, frente a una diapositiva con el linaje de maestros (Parampara)">
@@ -1004,6 +1030,7 @@
                   <tr><th scope="row">Certificación de Lonavla</th><td class="valor">USD 99</td></tr>
                 </tbody>
               </table>
+              <p class="inv-ipc">La cuota se actualiza mensualmente por IPC.</p>
             </article>
 
             <!-- Promociones -->
