@@ -134,10 +134,19 @@ Un solo bloque de datos, ordenado en tarjetas o en columnas.
 - Certificación del Instituto de Yoga Misiones Dr. M. L. Gharote · Código: 04114 · Resolución 271/2024 SPEPM
 - Certificación Internacional de The Lonavla Yoga Institute (India)
 
-**Inversión**
+**Inversión** (en tres grupos dentro de la misma tarjeta)
+
+En Argentina:
 - Matrícula: AR$ 210.000
 - 10 cuotas de AR$ 210.000
 - Nota debajo de la tabla: La cuota se actualiza mensualmente por IPC.
+
+Si vivís en el extranjero:
+- 10 cuotas de USD 180, más la matrícula
+- Pago adelantado: USD 1.800
+- En 2 cuotas (mes 1 y mes 7): USD 933 cada una
+
+Para todos:
 - Afiliación a Lonavla (Satsaṅga): USD 60
 - Certificación de Lonavla: USD 99
 
@@ -152,7 +161,7 @@ Un solo bloque de datos, ordenado en tarjetas o en columnas.
 - Si te inscribís antes de que termine 2026, tenés el descuento: 50 % OFF en la matrícula.
 
 **Charlas informativas** (tarjeta junto a la anterior):
-- 4 de diciembre, 18:30 h, por Zoom: charla informativa.
+- Febrero: charla informativa, fecha a confirmar.
 - Marzo: charla informativa, antes del inicio de clases.
 
 **Medios de pago** (sin datos bancarios en la página; los datos se envían a quien se inscribe):
