@@ -146,7 +146,7 @@ Si vivís en el extranjero:
 - 10 cuotas de USD 180
 
 Para todos:
-- Afiliación a Lonavla (Satsaṅga): USD 60
+- Afiliación a Lonavla: USD 60
 - Certificación de Lonavla: USD 99
 
 **Pago adelantado** (destacado): abonando por adelantado no se paga matrícula.
