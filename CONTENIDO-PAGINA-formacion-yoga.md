@@ -142,17 +142,16 @@ En Argentina:
 - Nota debajo de la tabla: La cuota se actualiza mensualmente por IPC.
 
 Si vivís en el extranjero:
-- 10 cuotas de USD 180, más la matrícula
-- Pago adelantado: USD 1.800
-- En 2 cuotas (mes 1 y mes 7): USD 933 cada una
+- Matrícula: USD 180
+- 10 cuotas de USD 180
 
 Para todos:
 - Afiliación a Lonavla (Satsaṅga): USD 60
 - Certificación de Lonavla: USD 99
 
-**Promociones en Argentina** (destacadas):
-- Pago total adelantado: AR$ 2.100.000, no abona matrícula
-- En 2 cuotas (marzo y julio): AR$ 1.080.000 cada una
+**Pago adelantado** (destacado): abonando por adelantado no se paga matrícula.
+- En Argentina: 1 pago de AR$ 2.100.000, o 2 pagos de AR$ 1.080.000 (al inicio y en junio)
+- En el extranjero: 1 pago de USD 1.800, o 2 pagos de USD 945 (al inicio y en junio)
 
 **Te inscribís pagando la matrícula** (tarjeta destacada, antes del botón de inscripción):
 - La inscripción se realiza abonando la matrícula.
