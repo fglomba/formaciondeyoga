@@ -157,7 +157,8 @@ Para todos:
 - La inscripción se realiza abonando la matrícula.
 
 **Charlas informativas** (tarjeta junto a la anterior):
-- Febrero: charla informativa, fecha a confirmar.
+- Viernes 5 de febrero: charla informativa, 18 h (Argentina).
+- Viernes 26 de febrero: charla informativa, 18 h (Argentina).
 - Marzo: charla informativa, antes del inicio de clases.
 
 **Medios de pago** (sin datos bancarios en la página; los datos se envían a quien se inscribe):
