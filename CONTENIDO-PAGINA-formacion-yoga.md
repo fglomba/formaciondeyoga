@@ -150,15 +150,12 @@ Para todos:
 - Afiliación a Lonavla (Satsaṅga): USD 60
 - Certificación de Lonavla: USD 99
 
-**Promociones** (destacadas):
-- 50 % OFF en la matrícula pagándola antes de enero de 2027
-- 20 % OFF con pago total antes de enero de 2027
-- 15 % OFF con pago total antes del inicio de clases
-- 10 % OFF pagando en 2 veces (hasta marzo y antes de junio)
+**Promociones en Argentina** (destacadas):
+- Pago total adelantado: AR$ 2.100.000, no abona matrícula
+- En 2 cuotas (marzo y julio): AR$ 1.080.000 cada una
 
 **Te inscribís pagando la matrícula** (tarjeta destacada, antes del botón de inscripción):
 - La inscripción se realiza abonando la matrícula.
-- Si te inscribís antes de que termine 2026, tenés el descuento: 50 % OFF en la matrícula.
 
 **Charlas informativas** (tarjeta junto a la anterior):
 - Febrero: charla informativa, fecha a confirmar.

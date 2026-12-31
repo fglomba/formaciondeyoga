@@ -111,7 +111,7 @@
     .dark a { color: var(--azafran-claro); }
     .dark a:hover { color: var(--crema); }
 
-    h1, h2, h3, .frase, .frase-xl, .promo .pct, .timeline .fecha, .mod-num, .carga .num, .horas .num { font-variant-numeric: lining-nums; }
+    h1, h2, h3, .frase, .frase-xl, .promo .monto, .timeline .fecha, .mod-num, .carga .num, .horas .num { font-variant-numeric: lining-nums; }
     .skt { font-family: var(--f-serif); font-style: italic; font-size: 1.1em; letter-spacing: .005em; }
     .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
@@ -300,9 +300,8 @@
     td.valor small { display: block; font-weight: 400; font-size: .88rem; color: var(--tinta); }
 
     .promos { display: grid; gap: 12px; }
-    .promo { background: var(--blanco); border: 2px solid var(--azafran); border-radius: var(--radius); padding: 16px 20px; display: grid; grid-template-columns: 5.4rem 1fr; gap: 0 14px; align-items: center; }
-    .promo .pct { font-family: var(--f-serif); font-weight: 700; font-size: 2.9rem; line-height: 1; color: var(--azafran-texto); white-space: nowrap; }
-    .promo .pct small { font-family: var(--f-sans); font-size: .78rem; font-weight: 600; margin-left: 3px; letter-spacing: .04em; }
+    .promo { background: var(--blanco); border: 2px solid var(--azafran); border-radius: var(--radius); padding: 16px 20px; display: grid; gap: 6px; }
+    .promo .monto { font-family: var(--f-serif); font-weight: 700; font-size: 1.9rem; line-height: 1.1; color: var(--azafran-texto); }
     .promo p { margin: 0; font-size: 1.02rem; line-height: 1.4; }
     .promos-t { font-size: var(--h-card); margin: 0 0 14px; }
     .copy { min-height: 44px; min-width: 104px; padding: 8px 18px; border-radius: 999px; background: transparent; cursor: pointer; border: 1.5px solid var(--salvia-osc); color: var(--salvia-osc); font-weight: 600; font-size: .98rem; transition: background-color .2s, color .2s; }
@@ -1053,12 +1052,10 @@
 
             <!-- Promociones -->
             <div class="i-promos reveal">
-              <h3 class="promos-t">Promociones</h3>
+              <h3 class="promos-t">Promociones en Argentina</h3>
               <ul class="promos">
-                <li class="promo"><span class="pct">50<small>% OFF</small></span><p>En la <strong>matrícula</strong> pagándola antes de enero de 2027.</p></li>
-                <li class="promo"><span class="pct">20<small>% OFF</small></span><p>Con <strong>pago total</strong> antes de enero de 2027.</p></li>
-                <li class="promo"><span class="pct">15<small>% OFF</small></span><p>Con <strong>pago total</strong> antes del inicio de clases.</p></li>
-                <li class="promo"><span class="pct">10<small>% OFF</small></span><p>Pagando <strong>en 2 veces</strong> (hasta marzo y antes de junio).</p></li>
+                <li class="promo"><span class="monto">AR$ 2.100.000</span><p>Con <strong>pago total adelantado</strong> no abonás la matrícula.</p></li>
+                <li class="promo"><span class="monto">2 cuotas de AR$&nbsp;1.080.000</span><p>Pagando <strong>en 2 veces</strong>: en marzo y en julio.</p></li>
               </ul>
             </div>
 
@@ -1081,7 +1078,6 @@
           <article class="card destacada reveal" aria-labelledby="h-insc">
             <h3 id="h-insc">Te inscribís pagando la matrícula</h3>
             <p class="insc-linea">La inscripción se realiza abonando la matrícula.</p>
-            <p class="insc-desc">Si te inscribís antes de que termine 2026, tenés el descuento: <strong>50 % OFF en la matrícula</strong>.</p>
           </article>
           <article class="card reveal" aria-labelledby="h-charlas">
             <h3 id="h-charlas">Charlas informativas</h3>
